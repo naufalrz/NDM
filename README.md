@@ -10,8 +10,10 @@ Pengelola unduhan untuk Windows 10 dan 11 (64-bit). Gratis, tanpa akun, tanpa ik
 
 - Mengunduh lebih cepat dengan beberapa koneksi sekaligus.
 - Melanjutkan unduhan yang terputus, selama servernya mendukung.
-- Mengambil unduhan langsung dari Chrome, Edge, dan Brave.
-- Mengatur antrean, jadwal, dan batas kecepatan.
+- Mengambil unduhan langsung dari Chrome, Edge, dan Brave: klik unduhannya, lalu pilih mau disimpan di mana.
+- Menampilkan kecepatan, sisa waktu, dan tiap koneksi di jendela tersendiri, lalu menawarkan membuka berkasnya setelah selesai.
+- Menyimpan unduhan di beberapa antrean, masing-masing dengan jadwalnya sendiri.
+- Membatasi kecepatan semua unduhan atau satu unduhan saja.
 - Mengunduh banyak berkas bernomor atau dari daftar tautan sekaligus.
 - Tetap berjalan di dekat jam saat jendelanya ditutup.
 - Memeriksa versi baru sekali sehari dan memperbarui lewat satu tombol.
